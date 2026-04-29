@@ -1,0 +1,1 @@
+SELECT * FROM dental_clinic.APPOINTMENT;
